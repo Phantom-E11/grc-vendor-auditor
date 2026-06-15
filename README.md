@@ -1,4 +1,6 @@
-GITHUB README (Phantom-E11 / GRC-Vendor-Risk-Auditor)
+**GITHUB README (Phantom-E11 / GRC-Vendor-Risk-Auditor)**
+
+
 Objective:
 The GRC Vendor Risk Auditor is a modular Python CLI pipeline that automates compliance risk scoring by securely ingesting vendor attributes and mapping technical OS-level configurations directly to quantifiable business risk tiers.
 
